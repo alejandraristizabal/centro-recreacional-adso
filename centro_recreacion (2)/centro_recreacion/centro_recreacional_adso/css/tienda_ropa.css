@@ -1,0 +1,748 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+ 
+  font-family: Arial, sans-serif;
+}
+/* header*/
+
+.header {
+  display: flex;
+  align-items: center;
+  max-height: 19%;
+  background: rgba(0, 0, 0, 0.6);
+  color: white;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1;
+  row-gap: 1000px;
+}
+.header .logo {
+  font-weight: bold;
+  font-size: 44px;
+  margin-top: 2%;
+  margin-left: 2%;
+
+}
+.nav a {
+  color: white;
+  text-decoration: none;
+  padding: 40px;
+}
+.nav {
+  margin-left: auto;
+  margin-right: 100px;
+  width: fit-content;
+}
+
+.auth{
+  margin-left: auto; 
+  margin-right: 110px;
+  width: fit-content; 
+}
+
+.auth .btn {
+  margin-left: 10px;
+  padding: 8px 15px;
+  border-radius: 5px;
+  text-decoration: none;
+  
+}
+
+.btn.login {
+  background: #0d6efd;
+  color: white;
+  font-size: 20px;
+}
+
+.btn.register {
+  color: white;
+  font-size: 20px;
+
+}
+/* imagen principal (verde) */
+
+.imagen_principal{
+  height: 110%; 
+  position: relative;
+  top: -8px;
+  right: -39%;
+  margin-left: -40%;
+  width: 101%; 
+  height: auto;
+  position: relative
+}
+
+/* menu */
+.grid-productos_menu {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 30px;
+  height: auto;
+  
+}
+
+.productos_menu {
+  width: 90%;
+  margin: auto;
+  text-align: center;
+  height: auto;
+}
+
+.producto_menu {
+  background: #FFF2F2;
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+  width: 90%;
+  height: 90px;
+}
+
+.producto_menu img {
+  width: 40%;
+  height: auto;
+  position: relative; 
+  top: -20px; 
+  right: -100px;
+}
+
+.producto_menu h3 {
+  font-size: 20px;
+  margin: 10px 0 5px;
+  text-align:  left;
+  position: relative; 
+  top: -120px; 
+  right: 10px;
+  
+}
+
+.producto_menu p {
+  font-size: 15px;
+  text-align:  left;
+  position: relative; 
+  top: -120px; 
+  right: 10px;
+
+}
+
+
+/* banner ofertas */
+.banner_descuentos{
+  height: 110%; 
+  position: relative;
+  top: 10px;
+  right: -39%;
+  margin-left: -40%;
+  width: 101%; 
+  height: auto;
+  position: relative;
+  z-index: -1;
+}
+
+/* para la piscina */
+
+.productos h2{
+  margin-top: 50px;
+}
+
+.productos {
+  width: 90%;
+  margin: auto;
+  text-align: center;
+}
+
+.grid-productos {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.producto {
+  background: #fddde6;
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+  height: 60%;
+}
+
+.producto img {
+  width: 100%;
+  height: 105%;
+ 
+}
+
+.producto h3 {
+  font-size: 20px;
+  margin: 10px 0 5px;
+  text-align:  left;
+
+}
+
+.producto p {
+  font-size: 20px;
+  margin-bottom: 10px;
+  text-align:  left;
+}
+
+.producto span {
+  font-size: 25px;
+  font-weight: bold;
+  color: #1d1d1d;
+}
+
+.banner_deportivo{
+  height: 110%; 
+  position: relative;
+  top: 15px;
+  right: -39%;
+  margin-left: -40%;
+  width: 101%; 
+  height: auto;
+  position: relative;
+  z-index: -1;
+}
+
+
+/* deportivo de hombre*/
+
+.tex_hombres{
+  font-size: 28px;
+  color: white;
+  background: #391E4B;
+  height: 50px;
+  margin-left: -6%;
+  margin-top: 70px;
+  width: 300px;
+}
+
+.deportivo_hombres {
+  width: 90%;
+  margin: auto;
+  text-align: center;
+
+}
+
+.grid-deportivo_hombres {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.deportivo {
+  background: rgb(131, 108, 131, 38%);
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+  height: 55%;
+}
+
+.deportivo img {
+  width: 80%;
+  height: 100%;
+ 
+}
+
+.deportivo h3 {
+  font-size: 20px;
+  margin: 10px 0 5px;
+  text-align:  left;
+  margin-top: 25px;
+
+}
+
+.deportivo p {
+  font-size: 20px;
+  margin-bottom: 10px;
+  text-align:  left;
+}
+
+.deportivo span {
+  font-size: 25px;
+  font-weight: bold;
+  color: #1d1d1d;
+}
+
+
+/* deportivo de mujeres*/
+
+.tex_mujeres{
+  font-size: 28px;
+  color: white;
+  background: #391E4B;
+  height: 50px;
+  margin-left: -6%;
+  margin-top: 40px;
+  width: 320px;
+}
+
+.deportivo_m {
+  width: 90%;
+  margin: auto;
+  text-align: center;
+}
+
+.grid-deportivo_mujeres{
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+  margin-top: 60px;
+  grid-row-gap: 50px;
+}
+
+.deportivo_mujeres{
+  background: rgb(131, 108, 131, 38%);
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+  height: 60%;
+}
+
+.deportivo_mujeres img {
+  width: 60%;
+  height: 105%;
+ 
+}
+.deportivo_mujeres h3 {
+  font-size: 20px;
+  margin: 40px 0 5px;
+  text-align:  left;
+
+}
+.deportivo_mujeres p {
+  font-size: 20px;
+  margin-bottom: 10px;
+  text-align:  left;
+}
+
+.deportivo_mujeres span {
+  font-size: 25px;
+  font-weight: bold;
+  color: #1d1d1d;
+}
+
+
+/* vestidos de baño niñas */
+
+.tex_niñas{
+  font-size: 28px;
+  color: white;
+  background: #E8CF88;
+  height: 50px;
+  margin-left: -9%;
+  margin-top: 40px;
+  width: 320px;
+}
+
+.vestidos_niña {
+  width: 90%;
+  margin: auto;
+  text-align: center;
+}
+
+.grid-vestidos_niña {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+  margin-top: 60px;
+  grid-row-gap: 50px;
+}
+
+.vestido{
+  background: rgba(250, 228, 161, 0.45);
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+  height: 60%;
+}
+
+.vestido img {
+  width: 60%;
+  height: 105%;
+ 
+}
+.vestido h3 {
+  font-size: 20px;
+  margin: 40px 0 5px;
+  text-align:  left;
+
+}
+.vestido p {
+  font-size: 20px;
+  margin-bottom: 10px;
+  text-align:  left;
+}
+
+.vestido span {
+  font-size: 25px;
+  font-weight: bold;
+  color: #1d1d1d;
+}
+
+
+/* vestidos de baño niños */
+
+.tex_niños{
+  font-size: 28px;
+  color: white;
+  background: #2FB288;
+  height: 50px;
+  margin-left: -8%;
+  margin-top: 50px;
+  width: 320px;
+}
+
+.vestidos_niño {
+  width: 90%;
+  margin: auto;
+  text-align: center;
+}
+
+.grid-vestidos_niño {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+  margin-top: 40px;
+  grid-row-gap: 50px;
+}
+
+.vestido_niño{
+  background:  rgba(45, 195, 195, 0.28);
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+  height: 60%;
+}
+
+.vestido_niño img {
+  width: 60%;
+  height: 105%;
+ 
+}
+.vestido_niño h3 {
+  font-size: 20px;
+  margin: 40px 0 5px;
+  text-align:  left;
+
+}
+.vestido_niño p {
+  font-size: 20px;
+  margin-bottom: 10px;
+  text-align:  left;
+}
+
+.vestido_niño span {
+  font-size: 25px;
+  font-weight: bold;
+  color: #1d1d1d;
+}
+
+/* vestidos de baño hombres */
+
+.tex_hombres_baño{
+  font-size: 28px;
+  color: white;
+  background: #36B22F;
+  height: 50px;
+  margin-left: -7%;
+  margin-top: 50px;
+  width: 320px;
+}
+
+.vestidos_hombres {
+  width: 90%;
+  margin: auto;
+  text-align: center;
+}
+
+.grid-vestidos_hombres {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+  margin-top: 40px;
+  grid-row-gap: 50px;
+}
+
+.vestido_hombres{
+  background: rgba(10, 195, 0, 0.28);
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+  height: 60%;
+}
+
+.vestido_hombres img {
+  width: 60%;
+  height: 100%;
+ 
+}
+.vestido_hombres h3 {
+  font-size: 20px;
+  margin: 40px 0 5px;
+  text-align:  left;
+
+}
+.vestido_hombres p {
+  font-size: 20px;
+  margin-bottom: 10px;
+  text-align:  left;
+}
+
+.vestido_hombres span {
+  font-size: 25px;
+  font-weight: bold;
+  color: #1d1d1d;
+}
+
+
+/* vestidos de baño mujeres */
+
+.tex_mujeres_baño{
+  font-size: 28px;
+  color: white;
+  background: #B22F8B;
+  height: 50px;
+  margin-left: -7%;
+  margin-top: 50px;
+  width: 320px;
+}
+
+.vestidos_mujeres {
+  width: 90%;
+  margin: auto;
+  text-align: center;
+}
+
+.grid-vestidos_mujeres {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+  margin-top: 40px;
+  grid-row-gap: 50px;
+}
+
+.vestido_mujeres{
+  background: rgba(141, 20, 125, 0.22);
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+  height: 60%;
+}
+
+.vestido_mujeres img {
+  width: 60%;
+  height: 100%;
+ 
+}
+.vestido_mujeres h3 {
+  font-size: 20px;
+  margin: 40px 0 5px;
+  text-align:  left;
+
+}
+.vestido_mujeres p {
+  font-size: 20px;
+  margin-bottom: 10px;
+  text-align:  left;
+}
+
+.vestido_mujeres span {
+  font-size: 25px;
+  font-weight: bold;
+  color: #1d1d1d;
+}
+
+
+.banner_zapatos{
+  height: 110%; 
+  position: relative;
+  top: 15px;
+  right: -39%;
+  margin-left: -40%;
+  width: 101%; 
+  height: auto;
+  position: relative;
+}
+
+.bann_h2{
+  z-index: 1;
+  font-size: 60px;
+  color: #111110;
+  margin-left: -60%;
+  text-align: center;
+
+}
+
+/* seccion deportiva */
+
+.banner_deportivo{
+  margin-top: 2%;
+  
+}
+.deportes {
+  width: 90%;
+  margin: auto;
+  text-align: center;
+}
+
+.grid-deportes {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+  margin-top: 40px;
+  grid-row-gap: 50px;
+}
+
+.deporte{
+  background: #E8E8E8;
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+  height: 60%;
+}
+
+.deporte img {
+  width: 60%;
+  height: 100%;
+ 
+}
+.deporte h3 {
+  font-size: 20px;
+  margin: 40px 0 5px;
+  text-align:  left;
+
+}
+.deporte p {
+  font-size: 20px;
+  margin-bottom: 10px;
+  text-align:  left;
+}
+
+.deporte span {
+  font-size: 25px;
+  font-weight: bold;
+  color: #1d1d1d;
+}
+
+
+/* seccion zapatos*/
+
+.banner_deportivo_z{
+  margin-top: 2%;
+  
+}
+.deportes_z {
+  width: 90%;
+  margin: auto;
+  text-align: center;
+}
+
+.grid-deportes_z {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+  margin-top: 40px;
+  grid-row-gap: 100px;
+}
+
+.deporte_z{
+  background: rgba(158, 125, 125, 0.24);
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+  height: 60%;
+}
+
+.deporte_z img {
+  width: 100%;
+  height: 100%;
+ 
+}
+.deporte_z h3 {
+  font-size: 20px;
+  margin: 40px 0 5px;
+  text-align:  left;
+
+}
+.deporte_z p {
+  font-size: 20px;
+  margin-bottom: 10px;
+  text-align:  left;
+}
+
+.deporte_z span {
+  font-size: 25px;
+  font-weight: bold;
+  color: #1d1d1d;
+}
+
+
+/* seccion de prodectos artesanales*/
+.tex_mujeres_a{
+  font-size: 28px;
+  color: white;
+  background: #743A00;
+  height: 50px;
+  margin-left: -7%;
+  margin-top: 6%;
+  width: 320px;
+}
+
+.vestidos_mujeres_a {
+  width: 90%;
+  margin: auto;
+  text-align: center;
+}
+
+.grid-vestidos_mujeres_a {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+  margin-top: 40px;
+  grid-row-gap: 50px;
+}
+
+.vestido_mujeres_a{
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+  height: 60%;
+}
+
+.vestido_mujeres_a img {
+  width: 60%;
+  height: 100%;
+ 
+}
+.vestido_mujeres_a h3 {
+  font-size: 20px;
+  margin: 40px 0 5px;
+  text-align:  left;
+
+}
+.vestido_mujeres_a p {
+  font-size: 20px;
+  margin-bottom: 10px;
+  text-align:  left;
+}
+
+.vestido_mujeres_a span {
+  font-size: 25px;
+  font-weight: bold;
+  color: #1d1d1d;
+}
+
+/*pie de pagina*/
+.banner-pie_pagina-img{
+  height: 100%; 
+  position: relative;
+  margin-top: 5%;
+  right: -35%;
+  margin-left: -40%;
+  width: 105%;
+  height: auto;
+  position: relative;
+}

@@ -1,0 +1,176 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* header*/
+.header {
+  display: flex;
+  align-items: center;
+  padding: 5px 50px;
+  background: rgba(0, 0, 0, 0.6);
+  color: white;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1;
+  row-gap: 1000px;
+
+}
+
+.header .logo {
+  font-weight: bold;
+  font-size: 44px;
+
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+  padding: 40px;
+
+}
+
+.nav {
+  margin-left: auto;  
+  margin-right: 100px;
+  width: fit-content;
+}
+
+
+.auth{
+  margin-left: auto; 
+  margin-right: 110px;
+  width: fit-content; 
+}
+
+.auth .btn {
+  margin-left: 10px;
+  padding: 8px 15px;
+  border-radius: 5px;
+  text-decoration: none;
+  
+}
+
+.btn.login {
+  background: #0d6efd;
+  color: white;
+  font-size: 20px;
+}
+
+.btn.register {
+  color: white;
+  font-size: 20px;
+
+}
+
+/*imagen principal*/
+.imagen_principal img{
+ height: 100%; 
+  right: -35%;
+  margin-left: -40%;
+  width: 105%;
+  position: relative;
+}
+.titulo-tienda {
+    z-index: 1;
+    font-size: 70px;
+    margin-left: 30%;
+
+}
+          
+.resaltado {
+    color: #f9a825; 
+}
+
+.frase {
+    font-size: 120%;
+    margin-bottom: 3%;
+}
+
+.contenedor-botones {
+    display: flex;
+    justify-content: center;
+    margin-top: 50%;
+    gap: 3%;
+}
+
+.boton {
+    width: 18%;
+    padding: 1.5% 0;
+    border: none;
+    color: white;
+    font-size: 110%;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.boton:hover {
+    transform: scale(1.05);
+}
+
+.boton-paquetes {
+   background-color: #BD6920;
+  }
+.boton-bebidas { 
+  background-color: #BD6920; 
+}
+.boton-helados { 
+  background-color: #BD6920;
+ }
+
+/*
+ ---------- SECCIÓN DE PRODUCTOS ---------- 
+.seccion-productos {
+    width: 90%;
+    margin: 3% auto;
+    text-align: center;
+}
+
+.titulo-productos {
+    font-size: 200%;
+    color: #333;
+    margin-bottom: 3%;
+}
+
+.contenedor-productos {
+    display: grid;
+    grid-template-columns: repeat(5, 19%);
+    justify-content: space-between;
+    gap: 2%;
+}
+
+.producto {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 3%;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+   
+}
+
+.imagen-producto {
+    width: 50%;
+    height: auto;
+    margin-bottom: 5%;
+}
+
+.nombre-producto {
+    font-size: 110%;
+    font-weight: bold;
+    margin-bottom: 1%;
+}
+
+.descripcion-producto {
+    font-size: 90%;
+    color: #666;
+    margin-bottom: 3%;
+}
+
+.precio-producto {
+    font-size: 110%;
+    font-weight: bold;
+    color: #f28c28;
+}

@@ -1,0 +1,196 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* ENCABEZADO */
+.header {
+  display: flex;
+  align-items: center;
+  padding: 5px 50px;
+  background: rgba(0, 0, 0, 0.6);
+  color: white;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1;
+  row-gap: 1000px;
+
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+  padding: 40px;
+
+}
+
+.nav {
+  margin-left: auto;  
+  margin-right: 100px;
+  width: fit-content;
+}
+
+
+.auth{
+  margin-left: auto; 
+  margin-right: 110px;
+  width: fit-content; 
+}
+
+.auth .btn {
+  margin-left: 10px;
+  padding: 8px 15px;
+  border-radius: 5px;
+  text-decoration: none;
+  
+}
+
+.btn.login {
+  background: #0d6efd;
+  color: white;
+  font-size: 20px;
+}
+
+.btn.register {
+  color: white;
+  font-size: 20px;
+
+}
+
+/* PORTADA */
+.portada-precios {
+    width: 100%;
+    height: 100%;
+    background-image: url('../img/precios/principal.png');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+    padding: 17% 0;
+}
+
+.portada-precios h1 {
+    font-size: 70px;
+    margin-right: 55%;
+    margin-top: -5%;
+}
+
+.portada-precios span {
+    color: orange;
+}
+
+.portada-precios p {
+    margin-top: -2%;
+    font-size: 30px;
+    margin-right: 57%;
+}
+
+/* ======= SECCIÓN DE PRECIOS ======= */
+.seccion-precios {
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 3% 0;
+    margin-left: 5%;
+    
+
+}
+
+.contenedor-precios {
+    width: 80%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3%;
+    justify-items: center;
+}
+
+.tarjeta-precio {
+    background-color: #fff;
+    width: 85%;
+    border-radius: 5%;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.15);
+    text-align: center;
+    padding: 5% 3%;
+    font-family: "Arial", sans-serif;
+}
+
+.tarjeta-precio h2 {
+    color: #6d6d6d;
+    font-size: 30px;
+    margin-bottom: 0%;
+}
+
+.tarjeta-precio h2 span {
+    display: inline-block;
+    background-color: #2C2B52;
+    color: #fff;
+    padding: 3% 12%;
+    border-radius: 20px;
+    font-size: 20px;
+}
+
+.valor {
+    color: #C99E11; 
+    font-size: 50px;
+    font-weight: bold;
+    margin: 4% 0 2% 0;
+}
+
+.por-dia {
+    color: #444;
+    font-weight: bold;
+    margin-bottom: 5%;
+}
+
+.descripcion {
+    color: #222;
+    font-size: 20px;
+    margin-bottom: 8%;
+}
+
+.boton-visitar {
+    background-color: #2C2B52;
+    color: #fff;
+    border: none;
+    border-radius: 15px;
+    padding: 2% 15%;
+    font-size: 30px;
+    cursor: pointer;
+    margin-top: 2%;
+}
+
+.boton-visitar:hover {
+    background-color: #2C2B52;
+}
+
+.incluye {
+    font-weight: bold;
+    margin-top: 6%;
+    color: #000;
+    font-size: 25px;
+}
+
+.detalle {
+    color: #333;
+    font-size: 17px;
+    margin-top: 2%;
+}
+
+.banner-pie_pagina-img{
+  height: 100%; 
+  position: relative;
+  top: 5px;
+  right: -35%;
+  margin-left: -40%;
+  width: 105%;
+  height: auto;
+  position: relative;
+}
+

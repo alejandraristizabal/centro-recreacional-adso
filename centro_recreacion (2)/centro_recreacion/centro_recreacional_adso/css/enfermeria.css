@@ -1,0 +1,212 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+ 
+  font-family: Arial, sans-serif;
+}
+.header {
+  display: flex;
+  align-items: center;
+  padding: 1% 2%;
+
+  color: white;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 2;
+}
+
+
+.nav a {
+  color: white;
+  text-decoration: none;
+  padding: 40px;
+
+}
+
+.nav {
+  margin-left: auto;  
+  margin-right: 100px;
+  width: fit-content;
+}
+
+
+.auth{
+  margin-left: auto; 
+  margin-right: 110px;
+  width: fit-content; 
+}
+
+.auth .btn {
+  margin-left: 10px;
+  padding: 8px 15px;
+  border-radius: 5px;
+  text-decoration: none;
+  
+}
+
+.btn.login {
+  background: #0d6efd;
+  color: white;
+  font-size: 20px;
+}
+
+.btn.register {
+  color: white;
+  font-size: 20px;
+
+}
+
+.logo img{
+  width: 120%;
+}
+
+/* ======== SECCIÓN PRINCIPAL ======== */
+.seccion-enfermeria {
+    width: 80%;
+    background: url('../img/enfermeria/fondo.png') no-repeat center/cover;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 17% 10%;
+    position: relative;
+}
+
+.contenido-enfermeria {
+    width: 90%;
+    display: grid;
+    grid-template-columns: 50% 50%;
+    align-items: center;
+}
+
+.texto-enfermeria h1 {
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 2%;
+}
+
+.texto-enfermeria .subtitulo {
+    font-size: 20px;
+    color: #dcdcdc;
+}
+
+/* ======== SECCIÓN DE INFORMACIÓN ======== */
+.seccion-informacion {
+    width: 75%;
+    background-color: #ffffff;
+    padding: 5% 8%;
+    margin-left: 5%;
+}
+
+.contenedor-tarjetas {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3%;
+    text-align: center;
+}
+
+.tarjeta-info {
+    background-color: #fff;
+    padding: 4%;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.15);
+    border-radius: 10px;
+}
+
+.tarjeta-info img {
+    width: 20%;
+    margin-bottom: 4%;
+}
+
+.tarjeta-info h3 {
+    font-size: 20px;
+    color: #000;
+    margin-bottom: 3%;
+}
+
+.tarjeta-info p {
+    color: #444;
+    font-size: 17px;
+    line-height: 1.5em;
+}
+
+/* ======== PIE DE PÁGINA ======== */
+.pie-pagina {
+    background-color: #1f2147;
+    color: white;
+    padding: 4% 10%;
+    font-family: "Arial", sans-serif;
+}
+
+.contenedor-pie {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 3%;
+}
+
+.logo-pie {
+    width: 60%;
+    margin-bottom: 5%;
+}
+
+.descripcion-pie {
+    font-size: 0.9em;
+    line-height: 1.5em;
+}
+
+.columna h3 {
+    font-size: 1.1em;
+    margin-bottom: 8%;
+}
+
+.columna ul {
+    list-style: none;
+    padding: 0;
+}
+
+.columna ul li {
+    margin-bottom: 4%;
+}
+
+.columna ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+.columna ul li a:hover {
+    text-decoration: underline;
+}
+
+.iconos-redes {
+    display: flex;
+    gap: 8%;
+    margin-bottom: 6%;
+}
+
+.iconos-redes img {
+    width: 25%;
+    cursor: pointer;
+}
+
+.iconos-redes img:hover {
+    opacity: 0.8;
+}
+
+.redes p {
+    font-size: 0.9em;
+}
+
+/*pie de pagina*/
+.banner-pie_pagina-img{
+    position: relative;
+  margin-top: 0%;
+  right: -35%;
+  margin-left: -40%;
+  width: 105%;
+  height: auto;
+  position: relative;
+}
+
+
