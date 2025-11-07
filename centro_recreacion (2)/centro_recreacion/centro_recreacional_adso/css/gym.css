@@ -1,7 +1,6 @@
 /* RESET */
-* { box-sizing: border-box; margin: 0; padding: 0; }
-
-
+* { box-sizing: border-box;
+   margin: 0; padding: 0; }
 
 body {
   font-family: "Poppins", sans-serif;
@@ -18,7 +17,6 @@ body {
 .barra-navegacion { 
   padding: 0% 0; 
    background:linear-gradient(180deg, #0a0a0a 0%, #1a0f1f 25%, #2b053b 60%, #5a0d91 100%);
-  border-radius: 8px;
 }
 
 .nav-flex {
@@ -67,7 +65,8 @@ body {
 /* HERO */
 
 .seccion-principal {
-   position: relative; margin-top: 10px; 
+   position: relative; 
+   margin-top: 10px; 
   }
 
 .imagen-principal {
@@ -101,7 +100,6 @@ body {
   grid-template-columns: repeat(3, 1fr);
   justify-items: center;
   background: linear-gradient(180deg, #0a0a0a 0%, #1a0f1f 25%, #2b053b 60%, #5a0d91 100%);
-  
   width: 100%;
   margin-top: -1%;
   
@@ -412,7 +410,7 @@ button:hover {
 
 /*pie de pagina*/
 .banner-pie_pagina-img{
-    position: relative;
+  position: relative;
   margin-top: 0%;
   right: -35%;
   margin-left: -40%;
@@ -421,3 +419,134 @@ button:hover {
   position: relative;
 }
 
+@media (max-width: 1024px){
+
+
+  .logo img{
+    width: 100%;
+  }
+  .menu {
+    gap:30px;
+  }
+  .menu a{
+    font-size: 22px;
+    position: relative;
+    right: 50px;
+  }
+  
+  .boton {
+    display: none;
+  }
+
+  .texto-principal h1 {
+    font-size: 30px;
+  }
+
+  .texto-principal p {
+    font-size: 30px; 
+    line-height:1.6; 
+  }
+
+  .seccion-cuadros {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 25px;
+}
+
+  .cuadro {
+  width: 70%;
+  height: 100%;
+  }
+
+.texto-membresia .subtitulo {
+  font-size: 30px;
+}
+.texto-membresia .descripcion {
+  font-size: 25px;
+}
+.imagen-membresia img {
+  width: 80%;
+  
+}
+.imagen-membresia .texto-imagen {
+  font-size: 25px;
+  position: relative;
+  top: 100px;
+  margin-left: 20px;
+}
+/*enrenadora*/
+.tarjeta {
+  display: flex;
+  max-width: 650px;
+  margin-top: 2%;
+  margin-left: 1%;
+}
+/*entrenador*/
+.perfil {
+  width: 33%;
+  margin-left: 66%;
+  position: relative;
+  bottom: 500px;
+}
+
+.texto-equipos h2 {
+  position: relative;
+  bottom: 330px;
+}
+.texto-equipos p, 
+.texto-equipos ul {
+
+  position: relative;
+  bottom: 340px;
+}
+.imagen-borde_1{
+  position: relative;
+  bottom: 70px;
+  left:  190px;
+  width: 18%;
+  
+}
+
+.imagen-borde_2{
+  position: relative;
+  bottom: 310px;
+  right: 30px;
+}
+.imagen-borde_3{
+  position: relative;
+  bottom: 310px;
+  right: 20px;
+}
+.imagen-borde_4{
+  position: relative;
+  bottom: 310px;
+  right: 10px;
+}
+
+.imagen-borde_5{
+  display: none;
+}
+
+.formulario-inscripcion{
+  position: relative;
+  bottom: 300px;
+}
+
+.banner-pie_pagina-img{
+  position: relative;
+  bottom: 300px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+}

@@ -26,6 +26,10 @@
 
 }
 
+nav a{
+  font-size : 20px;
+}
+
 .nav {
   margin-left: auto;  
   margin-right: 100px;
@@ -208,6 +212,20 @@ font-size: 33px;
   text-align: center;
   box-shadow: 0 4px 8px rgba(0,0,0,0.1);
 }
+.tarjeta_7 {
+  background: white;
+  border-radius: 8px;
+  padding: 1%;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.tarjeta_8 {
+  background: white;
+  border-radius: 8px;
+  padding: 1%;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
 
 .imagen-plato {
   width: 65%;
@@ -333,5 +351,52 @@ font-size: 33px;
   height: auto;
   position: relative;
   margin-top: 5%;
+}
+
+@media (max-width: 1024px){
+
+  .btn.register{
+    display:none;
+  }
+
+  .btn.login{
+    displaY: none;
+  }
+
+  nav a{
+    font-size:20px;
+  }
+
+  .hero h1 {
+    /* background: #E40000; */
+    position: relative;
+    z-index:5;
+  }
+
+  .grilla-almuerzos {
+  width: 90%;
+  margin: 0 auto 0% auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  justify-content: space-between;
+  gap: 3% 2%;
+}
+.tarjeta_7{
+  display: none;
+}
+.tarjeta_8{
+  display: none;
+}
+
+.almuerzos h2 {
+  position: relative;
+  top:17px ;
+}
+
+ 
+
+
+
+
 }
 

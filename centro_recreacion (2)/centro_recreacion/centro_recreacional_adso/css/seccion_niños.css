@@ -34,11 +34,14 @@
 }
 
 .nav {
-  margin-left: auto;   /* Empuja el bloque hacia la derecha */
-  margin-right: 100px;
+  margin-left: auto; 
+  margin-right: 20px;
   width: fit-content;
 }
 
+nav {
+  font-size: 25px;
+}
 
 .auth{
   margin-left: auto;   
@@ -134,10 +137,18 @@
 }
 
 /* Colores de borde personalizados */
-.guarderia { border-color: #e57373; }
-.parque { border-color: #81c784; }
-.zoologico { border-color: #ffd54f; }
-.entretenimiento { border-color: #7986cb; }
+.guarderia {
+   border-color: #e57373; 
+  }
+.parque {
+  border-color: #81c784;
+ }
+.zoologico { 
+  border-color: #ffd54f; 
+}
+.entretenimiento {
+   border-color: #7986cb; 
+   }
 
 /* banner guarderia */
 
@@ -282,16 +293,133 @@
 
 }
 
+@media (max-width: 1024px){
+
+.header{
+  overflow: hidden;
+  height: 120px;
+  width: 100%;
+  }  
+
+nav{
+  font-size: 17px;
+  position: relative ;
+  right:  150px;
+}
+
+.logo img{
+  width: 80%;
+  position: relative;
+  right: 25px;
+}
+
+.btn.login {
+  display: none;
+}
+
+.btn.register {
+  display: none;
+}
+
+.niño{
+  width: 76.1%;
+}
+.tex{
+  font-size: 14px;
+  position: relative;
+  right: 142px;
+}
+
+.contenedor {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  padding: 130px;
+}
+
+.cuadro {
+  width: 200px;
+  height: 280px;
+}
+
+.zoologico { 
+  position: relative;
+  top: 95px;
+  right: 130px;
+}
+.entretenimiento {
+  position: relative;
+  top: 95px;
+  right: 130px;
+
+}
+.guarderia {
+  position: relative;
+  right:130px
+   
+  }
+.parque {
+  position: relative;
+  right:130px
+
+ }
+.cuadro img {
+  width: 80%;
+  height: 60%;
+}
+
+.banner-guarderia {
+  width: 100%;
+}
+
+.contenedor_zoologico {
+  width: 1024px; 
+}
+
+
+.tarjeta {
+  width: 35%;  
+}
+.banner-pie_pagina-img{
+  width: 81%;
+}
+
+.diversion {
+  width: 76%
+}
+
+.banner-guarderia {
+  width: 86.8%;
+  position: relative;
+  top: 0px;
+}
+
+.btn_rojo {
+  position: absolute;
+  top: 80%;
+  padding: 10px 90px;
+  font-size: 32px;
+  left:  0%;
+}
+
+.banner-parque{
+  display:none;
+}
+
+.banner-parque-2 {
+  display: none;
+}
+
+.titulo {
+  font-size: 25px;
+  position: relative;
+  right: 120px;
+}
 
 
 
 
- 
 
 
-
-
-
-
-
-
+}

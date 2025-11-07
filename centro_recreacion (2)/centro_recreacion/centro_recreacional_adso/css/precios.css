@@ -26,6 +26,11 @@ body {
 
 }
 
+nav a{
+    font-size: 25px;
+    padding: 30px;
+}
+
 .nav {
   margin-left: auto;  
   margin-right: 100px;
@@ -192,5 +197,49 @@ body {
   width: 105%;
   height: auto;
   position: relative;
+}
+
+@media (max-width: 1024px){
+
+.btn.login {
+  display: none;
+}
+
+.btn.register {
+  display: none;
+
+}
+
+nav a{
+    font-size: 20px;
+}
+
+.portada-precios h1 {
+    font-size: 40px;
+    position: relative;
+    top:30px;
+}
+
+.portada-precios p {
+    font-size: 20px;
+    position: relative;
+    top:25px;
+}
+
+.seccion-precios {
+    width: 80%;
+    position: relative;
+    left: 50px;
+    
+
+}
+
+.contenedor-precios {
+    width: 100%;
+}
+
+
+
+
 }
 

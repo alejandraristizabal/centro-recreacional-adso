@@ -17,22 +17,23 @@ body {
   width: 100%;
   z-index: 1;
   row-gap: 1000px;
-
 }
 
 .header .logo {
   font-weight: bold;
   font-size: 44px;
-
 }
 
 .nav a {
   color: white;
   text-decoration: none;
   padding: 40px;
-
 }
 
+nav a{
+  font-size: 25px;
+   padding: 40px;
+}
 .nav {
   margin-left: auto;  
   margin-right: 100px;
@@ -180,3 +181,29 @@ body {
   position: relative;
 }
 
+@media (max-width: 1024px){
+
+  nav a {
+  font-size: 20px;
+}
+
+.btn.login {
+  display:  none;
+}
+
+.btn.register {
+   display:  none;
+}
+  .icono-balon {
+    width: 20%;
+    position: absolute;
+    right: 5%;
+    top: 30%;
+}
+
+
+  
+
+
+
+}
