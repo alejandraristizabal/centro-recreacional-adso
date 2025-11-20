@@ -253,7 +253,6 @@ font-size: 33px;
 .imagen-plato_8{
   width: 65%;
   margin-top: 4%;
- 
 
 }
 
@@ -275,6 +274,46 @@ font-size: 33px;
   margin-bottom: 0%;
   font-size: 30px;
 }
+
+
+.tarjeta_7 h3 {
+  color: #FFA500;
+  font-size: 35px;
+  margin-top: 13px;
+}
+
+.tarjeta_7 p {
+  font-size: 23px;
+  margin-bottom:1%;
+  color: #333;
+  text-align: justify;
+  padding: 5%;
+}
+
+.tarjeta_7 h4 {
+  margin-bottom: 0%;
+  font-size: 30px;
+}
+
+.tarjeta_8 h3 {
+  color: #FFA500;
+  font-size: 35px;
+  margin-top: 13px;
+}
+
+.tarjeta_8 p {
+  font-size: 23px;
+  margin-bottom:1%;
+  color: #333;
+  text-align: justify;
+  padding: 5%;
+}
+
+.tarjeta_8 h4 {
+  margin-bottom: 0%;
+  font-size: 30px;
+}
+
 
 /* Imagen de estrellas */
 .imagen-estrellas {
@@ -392,11 +431,62 @@ font-size: 33px;
   position: relative;
   top:17px ;
 }
+.cuadro-texto p{
+  font-size: 28px;
+  margin-top: 18%;
+  margin-left: 10%;
+  
+}
+}
 
- 
+@media (max-width: 980px) {
+  nav a {
+    font-size: 19px;
+  }
+  .hero h1 {
+    /* background: #E40000; */
+    position: relative;
+    z-index:5;
+  }
+.card h3 {
+ font-size: 15px;
+}
 
+.card p {
+  font-size: 10px;
+}
 
+.grilla-almuerzos {
+  width: 90%;
+  grid-template-columns: repeat(3, 1fr);
 
+}
+.tarjeta_7{
+  display: none;
+}
+.tarjeta_8{
+  display: none;
+}
+
+.almuerzos h2 {
+  position: relative;
+  top:17px ;
+}
+
+.tarjeta h3 {
+  font-size: 15px;
+
+}
+
+.tarjeta p {
+  font-size: 11px;
+}
+.cuadro-texto p{
+  font-size: 28px;
+  margin-top: 18%;
+  margin-left: 10%;
+  
+}
 
 }
 

@@ -1234,3 +1234,146 @@ nav a{
   grid-row-gap: 50px;
 }
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 430px){
+
+  nav a{
+    font-size: 13px;
+  }
+
+  .btn.register{
+    display: none;
+  }
+  .btn.login{
+    display: none;
+  }
+.logo img{
+  width: 98%;
+}
+.imagen_principal{
+  width: 102.8%;
+  height: 200px;
+}
+.grid-productos_menu {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 10px;
+  height: auto;
+  
+}
+.grid-productos {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+ 
+}
+
+.grid-deportivo_hombres {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+ 
+}
+
+.grid-deportivo_mujeres{
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+
+}
+.grid-vestidos_niña {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  
+}
+.grid-vestidos_hombres {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  
+}
+.grid-vestidos_mujeres {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+}
+.grid-deportes {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  
+}
+.grid-deportes_z {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  
+}
+.grid-vestidos_mujeres_a {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+
+}
+.producto_menu_m{
+  display: none;
+}
+.producto_m{
+  display: none;
+}
+.deportivo_f{
+  display:none;
+}
+.deportivo_mujeres_m{
+  display:none;
+}
+.vestido_n{
+  display: none;
+}
+.vestido_niño_h{
+  display:none;
+}
+.vestido_hombres_l{
+  display:none;
+}
+.vestido_mujeres_ñ{
+  display:none;
+}
+.deporte_d{
+  display:none;
+}
+.banner_deportivo{
+  position: relative;
+  top: 30px;
+}
+.deporte_z_r{
+  display:none;
+}
+.vestido_mujeres_a_r{
+  display:none;
+}
+
+.tex_mujeres_a{
+  position: relative;
+  top:20px;
+}
+
+.banner-pie_pagina-img{
+  width:106.7%;
+  position: relative;
+  top: 20px;
+}
+.grid-vestidos_niño {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 20px;
+  margin-top: 40px;
+  grid-row-gap: 50px;
+}
+}
