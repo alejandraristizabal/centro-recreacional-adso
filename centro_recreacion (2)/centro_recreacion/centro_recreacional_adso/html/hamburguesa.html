@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menú Hamburguesa</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body {
+        background: #f1f1f1;
+    }
+
+    /* ------ HEADER ------ */
+    header {
+        width: 100%;
+        background: #1a5fb4;
+        padding: 15px 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        color: white;
+    }
+
+    .logo {
+        font-size: 20px;
+        font-weight: bold;
+    }
+
+    /* ------ ICONO HAMBURGUESA ------ */
+    .hamburger {
+        width: 35px;
+        height: 28px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        cursor: pointer;
+    }
+
+    .hamburger span {
+        height: 4px;
+        width: 100%;
+        background: white;
+        border-radius: 5px;
+    }
+
+    /* ------ MENU DESPLEGABLE ------ */
+    .menu {
+        position: fixed;
+        top: 0;
+        right: -260px;
+        width: 260px;
+        height: 100%;
+        background: white;
+        padding: 20px;
+        box-shadow: -2px 0px 10px rgba(0,0,0,0.3);
+        transition: 0.3s;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .menu.open {
+        right: 0;
+    }
+
+    /* ------ BOTÓN X ------ */
+    .close-btn {
+        align-self: flex-end;
+        font-size: 28px;
+        font-weight: bold;
+        cursor: pointer;
+        color: #1a5fb4;
+    }
+
+    .menu ul {
+        list-style: none;
+        margin-top: 30px;
+    }
+
+    .menu ul li {
+        padding: 12px 0;
+        border-bottom: 1px solid #e0e0e0;
+    }
+
+    .menu ul li a {
+        color: #1a5fb4;
+        text-decoration: none;
+        font-size: 18px;
+    }
+
+    /* ------ RESPONSIVE 430px ------ */
+    @media (max-width: 430px) {
+        header {
+            padding: 12px 15px;
+        }
+
+        .logo {
+            font-size: 18px;
+        }
+
+        .hamburger {
+            width: 30px;
+            height: 24px;
+        }
+
+        .hamburger span {
+            height: 3px;
+        }
+
+        .menu {
+            width: 230px;
+            right: -230px;
+        }
+
+        .menu ul li a {
+            font-size: 17px;
+        }
+    }
+
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">Centro Recreacional ADSO</div>
+
+    <!-- ICONO HAMBURGUESA -->
+    <div class="hamburger" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</header>
+
+<!-- ------ MENÚ DESPLEGABLE ------ -->
+<nav class="menu" id="menu">
+    <div class="close-btn" onclick="toggleMenu()">×</div>
+
+    <ul>
+        <li><a href="#">Niños</a></li>
+        <li><a href="#">Adolescentes</a></li>
+        <li><a href="#">Adultos</a></li>
+        <li><a href="#">Restaurante</a></li>
+        <li><a href="#">Gym</a></li>
+        <li><a href="#">Cancha</a></li>
+        <li><a href="#">Enfermería</a></li>
+        <li><a href="#">Tienda de ropa</a></li>
+        <li><a href="#">Tienda de mecatos</a></li>
+        <li><a href="#">Califícanos</a></li>
+        <li><a href="#">Contáctanos</a></li>
+    </ul>
+</nav>
+
+<script>
+function toggleMenu() {
+    document.getElementById("menu").classList.toggle("open");
+}
+</script>
+
+</body>
+</html>
